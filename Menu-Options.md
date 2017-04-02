@@ -20,3 +20,6 @@ A further menu choice can be made here.
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/MakeNote.png)
 
 ### Make Note
+
+![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/NotePage2.png)
+
