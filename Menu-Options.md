@@ -30,7 +30,7 @@ The user then, can either create a note about their current location or manipula
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/writenote.png)
 
-The user can just tap the location they want to reference. This location will centre on the map and when the title and note fields are filled in, then the user then taps the "Add" button to store their note.
+The user can just tap the location they want to reference. This location will centre on the map and when the title and note fields are filled in, then the user taps the "Add" button to store their note.
 The new note will then show on the main "Notes page". 
 
 To reference the note from the Notes page, the user just taps the note itself.
