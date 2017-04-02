@@ -1,1 +1,0 @@
-![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/burgerMenu.png)
