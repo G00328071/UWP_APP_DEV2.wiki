@@ -1,6 +1,7 @@
 # Introduction
 This app was created as part of the 3rd year Software development course at GMIT Galway.
-In the Mobile Applications Development 2 module, Students were required to create a UWP and meeting the following requirements.
+In the Mobile Applications Development 2 module, Students were required to create a UWP, meeting the following requirements.
+
 Create a Universal Windows Project (UWP) that will each demonstrate the use of Isolated Storage
 and at least one other sensor or service available on the devices. These include:
 * Accelerometer or Gyroscope
