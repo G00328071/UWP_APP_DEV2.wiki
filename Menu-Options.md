@@ -8,8 +8,12 @@ On tapping the menu options the user has three choices
 
 
 Tapping on show map option, will launch the show map page with the devices current location to the centre of the map screen. 
-In order to zoom the slider bar can be drawn to adjust users preference or just pinch the screen (on touch screens ) and adjusted in this fashion.
+In order to zoom the slider bar can be drawn to adjust to the users preference or just pinch the screen (on touch screens ) and adjusted in this fashion.
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/mapLocation.png)
+
+A further menu choice can be made here.
+* Home - return to the launch screen
+* Make Note - Advance to the Make a note page
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/MakeNote.png)
