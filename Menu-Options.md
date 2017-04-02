@@ -25,8 +25,8 @@ A further menu choice can be made here.
 
 First select the select button on the bottom command bar then tap the "Add Note" icon
 This will bring the user to the Create note page.
-On loading, the user's current location will be centre of the displayed map
-The user then can either create a note about their current location or manipulate the map to make a note about another location.
+On loading, the user's current location will be centre of the displayed map.
+The user then, can either create a note about their current location or manipulate the map to make a note about another location.
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/writenote.png)
 
