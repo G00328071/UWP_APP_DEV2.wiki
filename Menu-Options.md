@@ -11,3 +11,5 @@ Tapping on show map option, will launch the show map page with the devices curre
 In order to zoom the slider bar can be drawn to adjust users preference or just pinch the screen (on touch screens ) and adjusted in this fashion.
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/mapLocation.png)
+
+![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/MakeNote.png)
