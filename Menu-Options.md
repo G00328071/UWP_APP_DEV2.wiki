@@ -23,3 +23,10 @@ A further menu choice can be made here.
 
 ![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/NotePage2.png)
 
+First select the select button on the bottom command bar then tap the "Add Note" icon
+This will bring the user to the Create note page.
+On loading the user's current location will be centre of the displayed map
+The user then can either create a note about their current location or manipulate to make a note about another location.
+the user can just tap the location they want to reference. This location will centre on the map and when the title and note fields are filled in, then the user must tap the "Add" button to store their note.
+The new note will then show on the main "Notes page"  
+ 
