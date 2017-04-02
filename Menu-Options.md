@@ -39,4 +39,7 @@ To reference the note from the Notes page, the user just taps the note itself.
 
 
  The referenced note is now displayed with an icon marking the location to which the note refers to.
+
+![](https://github.com/G00328071/UWP_APP_DEV2/blob/master/images/NotePage4.png)
+
 The User now has the option of deleting the note or cancelling back to the "Note" page.
